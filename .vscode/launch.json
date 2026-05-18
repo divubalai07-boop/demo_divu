@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/day_3/aniamtion.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day_3/aniamtion.html"
+        },
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/day_7/focus_change.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day_7/focus_change.html"
+        },
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/day_7/keypressevent.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day_7/keypressevent.html"
+        }
+    ]
+}
